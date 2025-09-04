@@ -1,5 +1,6 @@
 <?php
 require_once "../includes/db.php";
+
 session_start();
 
 // --- Validación de acceso (solo admin puede entrar) ---

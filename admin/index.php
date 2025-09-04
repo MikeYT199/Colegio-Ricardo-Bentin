@@ -2,7 +2,6 @@
 session_start();
 require '../includes/db.php';
 
-
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $usuario = $_POST['usuario'];
     $clave = $_POST['clave'];
@@ -12,7 +11,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
     if ($user && password_verify($clave, $user['clave'])) {
-        // Guardamos el ID de la BD en la sesión con el mismo nombre que la columna
+        // Guardamos el ID de la BD en la sesión
         $_SESSION['id_usuario'] = $user['id']; 
         $_SESSION['usuario'] = $user['usuario'];
         $_SESSION['rol'] = $user['rol'];
@@ -29,17 +28,29 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <title>Login - Colegio</title>
-    <link rel="stylesheet" href="../assets/css/login.css">
+    <link rel="stylesheet" href="../assets/css/index.css">
 </head>
-<body>
-    <h2>Iniciar Sesión</h2>
-    <?php if (isset($error)) echo "<p style='color:red;'>$error</p>"; ?>
-    <form method="POST">
-        <label>Usuario:</label>
-        <input type="text" name="usuario" required>
-        <label>Contraseña:</label>
-        <input type="password" name="clave" required>
-        <button type="submit">Ingresar</button>
-    </form>
+<body class="login-body">
+
+    <div class="login-container">
+        <h2 class="login-title">Iniciar Sesión</h2>
+
+        <?php if (isset($error)): ?>
+            <div class="login-error"><?= htmlspecialchars($error) ?></div>
+        <?php endif; ?>
+
+        <form method="POST" class="login-form">
+            <div class="form-group">
+                <label for="usuario">Usuario</label>
+                <input type="text" id="usuario" name="usuario" required>
+            </div>
+            <div class="form-group">
+                <label for="clave">Contraseña</label>
+                <input type="password" id="clave" name="clave" required>
+            </div>
+            <button type="submit" class="btn-login">Ingresar</button>
+        </form>
+    </div>
+
 </body>
 </html>
