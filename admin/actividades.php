@@ -10,6 +10,9 @@ if (!isset($_SESSION['id_usuario'])) {
 require_once "../includes/db.php";
 include "includes/header.php";
 
+#poner la ruta de estilo que esta en css
+echo '<link rel="stylesheet" href="../assets/css/Adactividades.css">';
+
 // Procesar formulario de subida de actividad
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $titulo = $_POST['titulo'];
@@ -68,6 +71,7 @@ $actividades = $stmt->fetchAll(PDO::FETCH_ASSOC);
             <label for="archivo" class="form-label">Archivo</label>
             <input type="file" class="form-control" id="archivo" name="archivo" required>
         </div>
+        <br>
         <button type="submit" class="btn btn-primary">Agregar Actividad</button>
     </form>
 </div>

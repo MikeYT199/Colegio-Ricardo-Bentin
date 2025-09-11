@@ -1,0 +1,72 @@
+/* assets/css/Addocumentos.php */
+/* Estilo profesional para documentos */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f9fa;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+.document-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 40px 50px;
+}
+
+.document-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #e1e4e8;
+    padding-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.document-meta {
+    font-size: 1rem;
+    color: #6c757d;
+    margin-bottom: 28px;
+}
+
+.document-content {
+    font-size: 1.12rem;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.document-section {
+    margin-bottom: 32px;
+}
+
+.document-section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 12px;
+    border-left: 4px solid #007bff;
+    padding-left: 10px;
+}
+
+.document-footer {
+    font-size: 0.98rem;
+    color: #888;
+    border-top: 1px solid #e1e4e8;
+    padding-top: 16px;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .document-container {
+        padding: 20px 10px;
+    }
+    .document-title {
+        font-size: 1.4rem;
+    }
+}

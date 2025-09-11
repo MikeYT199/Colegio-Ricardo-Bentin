@@ -1,6 +1,9 @@
 <?php
 require_once "../includes/db.php";
 
+
+echo '<link rel="stylesheet" href="../assets/css/Adusuarios.css">';
+
 session_start();
 
 // --- Validación de acceso (solo admin puede entrar) ---
@@ -77,7 +80,7 @@ $usuarios = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ?>
 
 <?php include "includes/header.php"; ?>
-<link rel="stylesheet" href="../assets/css/login.css">
+
 
 <div class="container">
     <h2>Gestión de Usuarios</h2>

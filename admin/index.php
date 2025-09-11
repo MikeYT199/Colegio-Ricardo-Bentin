@@ -2,23 +2,38 @@
 session_start();
 require '../includes/db.php';
 
+// Redirigir si ya está autenticado
+if (isset($_SESSION['id_usuario'])) {
+    header("Location: dashboard.php");
+    exit();
+}
+
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $usuario = $_POST['usuario'];
     $clave = $_POST['clave'];
 
-    $stmt = $pdo->prepare("SELECT * FROM usuarios WHERE usuario = :usuario LIMIT 1");
-    $stmt->execute(['usuario' => $usuario]);
-    $user = $stmt->fetch(PDO::FETCH_ASSOC);
-
-    if ($user && password_verify($clave, $user['clave'])) {
-        // Guardamos el ID de la BD en la sesión
-        $_SESSION['id_usuario'] = $user['id']; 
-        $_SESSION['usuario'] = $user['usuario'];
-        $_SESSION['rol'] = $user['rol'];
-        header("Location: dashboard.php");
-        exit();
+    // Verificar si los campos no están vacíos
+    if (empty($usuario) || empty($clave)) {
+        $error = "Por favor, complete ambos campos.";
     } else {
-        $error = "Usuario o contraseña incorrectos";
+        // Consulta para verificar el usuario admin en la base de datos
+        $stmt = $pdo->prepare("SELECT * FROM usuarios WHERE usuario = :usuario LIMIT 1");
+        $stmt->execute(['usuario' => $usuario]);
+        $user = $stmt->fetch(PDO::FETCH_ASSOC);
+
+        // Verificar si el usuario existe y si la contraseña es correcta
+        if ($user && isset($user['clave']) && password_verify($clave, $user['clave'])) {
+            // Guardar los datos del admin en la sesión
+            $_SESSION['id_usuario'] = $user['id']; 
+            $_SESSION['usuario'] = $user['usuario'];
+            $_SESSION['rol'] = $user['rol'];
+
+            // Redirigir al dashboard
+            header("Location: dashboard.php");
+            exit();
+        } else {
+            $error = "Usuario o contraseña incorrectos";
+        }
     }
 }
 ?>
@@ -49,6 +64,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <input type="password" id="clave" name="clave" required>
             </div>
             <button type="submit" class="btn-login">Ingresar</button>
+            <br>
+            </br>
+            <div>
+                <a href="../index.php" class="btn-regresar">Regresar</a>
+            </div>
         </form>
     </div>
 

@@ -3,6 +3,8 @@ session_start();
 require_once '../includes/db.php';
 include "includes/header.php";
 
+#poner la ruta de estilo que esta en css
+echo '<link rel="stylesheet" href="../assets/css/Adprofesores.css">';
 
 // 🔐 Verificar login (solo admin)
 if (!isset($_SESSION['usuario']) || $_SESSION['rol'] !== 'admin') {
