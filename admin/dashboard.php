@@ -35,27 +35,9 @@ include 'includes/header.php';
                 <div class="col-md-3 mb-3">
                     <div class="card bg-light h-100">
                         <div class="card-body">
-                            <h5 class="card-title">Estudiantes</h5>
-                            <p class="card-text">Administra la información de los estudiantes.</p>
-                            <a href="estudiantes.php" class="btn btn-outline-info btn-sm">Ver estudiantes</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-3 mb-3">
-                    <div class="card bg-light h-100">
-                        <div class="card-body">
                             <h5 class="card-title">Profesores</h5>
                             <p class="card-text">Gestiona los datos de los profesores.</p>
                             <a href="profesores.php" class="btn btn-outline-warning btn-sm">Ver profesores</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-3 mb-3">
-                    <div class="card bg-light h-100">
-                        <div class="card-body">
-                            <h5 class="card-title">Cursos</h5>
-                            <p class="card-text">Administra los cursos y asignaturas.</p>
-                            <a href="cursos.php" class="btn btn-outline-secondary btn-sm">Ver cursos</a>
                         </div>
                     </div>
                 </div>

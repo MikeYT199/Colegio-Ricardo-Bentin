@@ -1,6 +1,6 @@
 <?php
 include 'includes/header.php';
-require_once 'includes/db.php'; // 🔗 Conexión a BD
+require_once 'includes/db.php'; 
 ?>
 
 <main style="padding:40px; background:#f9f9f9; min-height:100vh;">
@@ -27,7 +27,7 @@ require_once 'includes/db.php'; // 🔗 Conexión a BD
                 <h3 style="color:#0074E4; margin:10px 0;"><?= htmlspecialchars($prof['nombre']) ?></h3>
                 <p style="color:#555; margin:5px 0;"><?= htmlspecialchars($prof['especialidad']) ?></p>
                 <?php if ($prof['cumpleanios']): ?>
-                    <p style="font-size:14px; color:#777;">🎂 Cumpleaños: <?= date("d/m", strtotime($prof['cumpleanios'])) ?></p>
+                    <p style="font-size:14px; color:#777;">🎂 Cumpleaños: <?= date("d/m/Y", strtotime($prof['cumpleanios'])) ?></p>
                 <?php endif; ?>
                 <?php if ($prof['email']): ?>
                     <p style="font-size:14px; color:#555;">📧 <?= htmlspecialchars($prof['email']) ?></p>

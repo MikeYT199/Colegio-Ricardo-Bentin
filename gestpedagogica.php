@@ -1,5 +1,6 @@
 <?php include 'includes/header.php'; ?>
 
+
 <main style="padding:40px; background:#f9f9f9; min-height:100vh;">
     <h2 style="text-align:center; color:#0074E4; margin-bottom:40px;">
         Gestión Pedagógica
@@ -22,7 +23,7 @@
         <!-- Sección Inicial -->
         <a href="inicial.php" style="text-decoration:none; color:inherit;">
             <div class="gp-card">
-                <img src="assets/img/inicial.jpg" alt="Nivel Inicial" style="width:100%; height:240px; object-fit:cover;">
+                <img src="assets/img/Inicial.png" alt="Nivel Inicial" style="width:100%; height:240px; object-fit:cover;">
                 <div style="padding:20px; text-align:center;">
                     <h3 style="margin:0; color:#0074E4;">Nivel Inicial</h3>
                 </div>

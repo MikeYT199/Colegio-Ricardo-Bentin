@@ -21,6 +21,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $stmt->execute(['usuario' => $usuario]);
         $user = $stmt->fetch(PDO::FETCH_ASSOC);
 
+
         // Verificar si el usuario existe y si la contraseña es correcta
         if ($user && isset($user['clave']) && password_verify($clave, $user['clave'])) {
             // Guardar los datos del admin en la sesión

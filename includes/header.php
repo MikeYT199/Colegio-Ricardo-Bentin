@@ -35,9 +35,10 @@ if (session_status() === PHP_SESSION_NONE) {
                 <li><a href="index.php" style="color:#fff; text-decoration:none; font-weight:500;">Inicio</a></li>
                 <li><a href="gestpedagogica.php" style="color:#fff; text-decoration:none; font-weight:500;">Gest.Pedagógica</a></li>
                 <li><a href="actividades.php" style="color:#fff; text-decoration:none; font-weight:500;">Actividades</a></li>
+                <li><a href="nosotros.php" style="color:#fff; text-decoration:none; font-weight:500;">Nosotros</a></li>
                 <li><a href="profesores.php" style="color:#fff; text-decoration:none; font-weight:500;">Profesores</a></li>
                 <li><a href="documentos.php" style="color:#fff; text-decoration:none; font-weight:500;">Documentos</a></li>
-                <li><a href="admin/index.php" style="color:#fff; text-decoration:none; font-weight:500;">Iniciar Sesión</a></li>
+                <li><a href="admin/index.php" style="color:#fff; text-decoration:none; font-weight:500;">Administración</a></li>
             </ul>
         </nav>
     </div>

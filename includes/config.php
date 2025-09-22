@@ -25,4 +25,6 @@ define('DB_NAME', getenv('DB_NAME'));   // Obtiene el valor de DB_NAME
 define('DB_USER', getenv('DB_USER'));   // Obtiene el valor de DB_USER
 define('DB_PASS', getenv('DB_PASS'));   // Obtiene el valor de DB_PASS
 define('BASE_URL', getenv('BASE_URL')); // Obtiene el valor de BASE_URL
+define('CHARSET', getenv('CHARSET'));   // Obtiene el valor de CHARSET
+define('DB_PORT', getenv('DB_PORT'));   // Obtiene el valor de DB_PORT
 ?>
