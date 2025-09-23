@@ -2,6 +2,7 @@
 session_start();
 require_once "../includes/db.php";
 
+
 // Validar sesión
 if (!isset($_SESSION['id_usuario']) || $_SESSION['rol'] != 'admin') {
     header("Location: index.php");
@@ -67,7 +68,7 @@ $documentos = $stmt->fetchAll(PDO::FETCH_ASSOC);
 ?>
 
 <?php include "includes/header.php"; ?>
-<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/Addocumentos.css">
 
 <div class="container">
     <h2>Gestión de Documentos</h2>
@@ -106,3 +107,7 @@ $documentos = $stmt->fetchAll(PDO::FETCH_ASSOC);
 </div>
 
 <?php include 'includes/footer.php'; ?>
+
+
+
+

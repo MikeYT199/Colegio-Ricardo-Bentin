@@ -1,7 +1,10 @@
 <?php
 session_start();
 require_once '../includes/db.php';
+include "includes/header.php";
 
+#poner la ruta de estilo que esta en css
+echo '<link rel="stylesheet" href="../assets/css/Adprofesores.css">';
 
 // 🔐 Verificar login (solo admin)
 if (!isset($_SESSION['usuario']) || $_SESSION['rol'] !== 'admin') {
@@ -122,7 +125,6 @@ if (isset($_GET['eliminar'])) {
 </head>
 <body>
     <h1>Gestión de Profesores</h1>
-    <a href="dashboard.php">⬅ Volver al Dashboard</a>
 
     <h2><?= $editando ? "Editar Profesor" : "Agregar Profesor" ?></h2>
     <form method="POST" enctype="multipart/form-data">
@@ -172,7 +174,10 @@ if (isset($_GET['eliminar'])) {
                 </td>
             </tr>";
         }
+        
+        
         ?>
     </table>
+    <?php include "includes/footer.php"; ?>
 </body>
 </html>

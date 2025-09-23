@@ -1,0 +1,141 @@
+/* Estilos para la gestión de usuarios */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6fa;
+    margin: 0;
+    padding: 0;
+}
+
+.usuarios-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    padding: 32px 40px;
+}
+
+.usuarios-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.usuarios-header h2 {
+    font-size: 2rem;
+    color: #2d3a4b;
+    margin: 0;
+}
+
+.btn-agregar {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-agregar:hover {
+    background: #125ea8;
+}
+
+.usuarios-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.usuarios-table th, .usuarios-table td {
+    padding: 12px 10px;
+    text-align: left;
+}
+
+.usuarios-table th {
+    background: #e3eaf4;
+    color: #2d3a4b;
+    font-weight: 600;
+}
+
+.usuarios-table tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.usuarios-table tr:hover {
+    background: #e9f1fb;
+}
+
+.btn-editar, .btn-eliminar {
+    border: none;
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-right: 6px;
+    transition: background 0.2s;
+}
+
+.btn-editar {
+    background: #43a047;
+    color: #fff;
+}
+
+.btn-editar:hover {
+    background: #357a38;
+}
+
+.btn-eliminar {
+    background: #e53935;
+    color: #fff;
+}
+
+.btn-eliminar:hover {
+    background: #b71c1c;
+}
+
+/* Formularios de usuario */
+.form-usuario {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.form-usuario label {
+    font-weight: 500;
+    color: #2d3a4b;
+}
+
+.form-usuario input, .form-usuario select {
+    padding: 9px 12px;
+    border: 1px solid #bfc9d9;
+    border-radius: 4px;
+    font-size: 1rem;
+    background: #f8fafc;
+}
+
+.form-usuario input:focus, .form-usuario select:focus {
+    outline: none;
+    border-color: #1976d2;
+    background: #fff;
+}
+
+.form-usuario .btn-guardar {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 10px 0;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+.form-usuario .btn-guardar:hover {
+    background: #125ea8;
+}

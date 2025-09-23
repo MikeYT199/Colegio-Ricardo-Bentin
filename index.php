@@ -146,23 +146,6 @@ session_start();
     </div>
   </section>
 
-  <!-- Misión y Visión -->
-  <section class="my-5">
-    <h3 class="text-center text-primary fw-bold mb-4">Misión y Visión</h3>
-    <div class="row">
-      <div class="col-md-6">
-        <h4 class="fw-bold">Misión</h4>
-        <p>Formar estudiantes íntegros, con valores sólidos, competencias académicas y capacidad crítica,
-        para contribuir al desarrollo de la sociedad.</p>
-      </div>
-      <div class="col-md-6">
-        <h4 class="fw-bold">Visión</h4>
-        <p>Ser una institución líder en educación, reconocida por su excelencia, innovación pedagógica
-        y compromiso con la comunidad.</p>
-      </div>
-    </div>
-  </section>
-
   <!-- Foto al final -->
   <section class="text-center my-5">
     <img src="assets/img/slide3.jpg" class="img-fluid rounded shadow-lg" alt="Foto final">
